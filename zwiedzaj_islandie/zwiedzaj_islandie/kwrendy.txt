@@ -1,0 +1,4 @@
+Zap1 SELECT idObiekt, plik, nazwa FROM obiekty
+ WHERE panstwo = "Islandia";
+Zap2 SELECT o.plik, o.nazwa, o.nazwaCechy, o.wartoscCechy, o.opis, r.rodzaj FROM obiekty o, rodzaje r WHERE r.idRodzaj=o.idRodzaj AND o.idObiekt=46;
+Zap3 SELECT nazwa FROM obiekty WHERE idRodzaj = 10 AND panstwo = "Islandia";
