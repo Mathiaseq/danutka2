@@ -5,7 +5,18 @@ function oblicz(){
 }
 
 function wycena(){
-    let waga = document.getElementById("waga").value;
-    let expres = document.getElementById("expres").value;
-    document.getElementById("koszt").innerHTML = "Koszt przesyłki: " ++ " zł"; 
+    let waga = Number(document.getElementById("waga").value);
+    let ekspres = document.getElementById("ekspres");
+    let cena;
+        if(waga <= 5){
+            cena = 15;
+        }
+        else if(waga > 5){
+            cena = 25;
+        }
+        if(ekspres.checked){
+            cena = (cena+10);
+        }
+    document.getElementById("koszt").innerHTML = "Koszt przesyłki: " +cena+ " zł"; 
 }
+
