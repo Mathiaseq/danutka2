@@ -39,16 +39,24 @@
             Podpowiedź: to, czy checkbox jest zaznaczony, sprawdza .checked.
             -->
 
+            <table>
+                <tr>
+                    <th>Tytuł</th>
+                    <th>Autor</th>
+                </tr>
             <?php
-                
+                $link = mysqli_connect("localhost", "root", "", "biblioteka");
+                $zap1 = "SELECT tytul, autor FROM ksiazki WHERE rok > 2000;";
+                $wynik1 = mysqli_query($link, $zap1);
+
+                while ($wiersz = mysqli_fetch_row($wynik1)) {
+                    echo "<tr><td>$wiersz[0]</td><td>$wiersz[1]</td></tr>";
+                }
+
+            mysqli_close($link);
             ?>
 
-            <!--Zadanie 3
-            Baza biblioteka, tabela ksiazki (id, tytul, autor, rok). 
-            Serwer localhost, użytkownik root, bez hasła. Wyświetl w tabeli HTML, 
-            z nagłówkami, tytuły i autorów książek wydanych po 2000 roku.
-            -->
-
+            </table>
         </section>
     </main>
 <footer>
