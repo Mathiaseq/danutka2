@@ -2,9 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" type="text/css" href="style.css">
     <script src="script.js"></script>
 </head>
 <body>
@@ -15,6 +14,30 @@
         <label for="name">Name:</label>
         <input type="text" id="name" name="name">
         <button type="button" onclick="submitForm()">wyslij</button>
+        <section>
+            <input type="number" id="litry">
+            <button type="button" onclick="oblicz()">Oblicz</button>
+            <p id="wynik"></p>
+
+            <!--ZADANIE 1 
+            Napisz funkcję oblicz(). Litr paliwa kosztuje 6 zł. 
+            Po kliknięciu ma się wyświetlić: Do zapłaty: ... zł.
+            -->
+
+            <input type="number" id="waga">
+            <input type="checkbox" id="ekspres"> Przesyłka ekspresowa
+            <button type="button" onclick="wycena()">Wyceń</button>
+            <p id="koszt"></p>
+
+            <!--ZADANIE 2 
+            Napisz funkcję wycena():
+                waga do 5 kg włącznie kosztuje 15 zł, a powyżej 5 kg 25 zł,
+                jeśli checkbox jest zaznaczony, dolicz 10 zł,
+                wyświetl: Koszt przesyłki: ... zł.
+            Podpowiedź: to, czy checkbox jest zaznaczony, sprawdza .checked.
+            -->
+
+        </section>
     </main>
 <footer>
     <em>Created by: Mateusz Dęga</em>
