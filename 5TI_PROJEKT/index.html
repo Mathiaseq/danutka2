@@ -1,25 +1,51 @@
 <!DOCTYPE html>
-<html lang="PL-pl">
+<html lang="pl">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Szkoła muzyczna</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js"></script>
+    <script src="index.js" defer></script>
 </head>
 <body>
     <header>
-        <h1>Szkoła muzyczna</h1>
+        <h1>Witaj w naszej szkole muzycznej!</h1>
+        <nav>
+            <ul>
+                <li><a href="#oferta">Oferta</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#cennik">Cennik</a></li>
+                <li><a href="#terminarz">Terminarz</a></li>
+                <li><a href="#kadra">Kadra</a></li>
+            </ul>
+        </nav>
     </header>
     <main>
-        <p>Witaj w naszej szkole muzycznej!</p>
         <section id="oferta">
-            <h2>Oferta edukacyjna</h2>
-            <ul>
-                <li>Lekcje gry na instrumentach</li>
-                <li>Zajęcia wokalne</li>
-                <li>Teoria muzyki</li>
-                <li>Warsztaty muzyczne</li>
-            </ul>
+            <h2>Oferta gry na instrumentach</h2>
+            <div class="karty">
+                <article class="karta">
+                    <h3>Fortepian</h3>
+                    <p>Lekcje gry na fortepianie prowadzone przez Pana profesora Jana Kowalskiego</p>
+                </article>
+                <article class="karta">
+                    <h3>Skrzypce</h3>
+                    <p>Lekcje gry na skrzypcach u Pani profesor Anny Nowak</p>
+                </article>
+                <article class="karta">
+                    <h3>Gitara</h3>
+                    <p>Lekcje gry na gitarze u Pana profesora Piotra Wiśniewskiego</p>
+                </article>
+                <article class="karta">
+                    <h3>Perkusja</h3>
+                    <p>Lekcje gry na perkusji u Pani profesor Marii Kowalskiej</p>
+                </article>
+                <article class="karta">
+                    <h3>Saksofon</h3>
+                    <p>Lekcje gry na saksofonie u Pana profesora Tadeusza Wiśniewskiego</p>
+                </article>
+            </div>
+            <p>Prowadzimy również zajęcia wokalne i teorię muzyki.</p>
         </section>
         <section id="galeria">
             <h2>Galeria</h2>
@@ -30,7 +56,8 @@
             </div>
         </section>
         <section id="cennik">
-            <table>
+            <h2>Cennik</h2>
+            <table border="1">
                 <tr><th>Usługa</th><th>Czas trwania</th><th>Cena</th></tr>
                 <tr><td>Lekcje gry na instrumentach</td><td>45 minut</td><td>50 zł</td></tr>
                 <tr><td>Zajęcia wokalne</td><td>45 minut</td><td>50 zł</td></tr>
@@ -38,9 +65,41 @@
                 <tr><td>Warsztaty muzyczne</td><td>90 minut</td><td>100 zł</td></tr>
             </table>
         </section>
+        <section id="terminarz">
+            <h2>Wybór instrumentu i terminu</h2>
+            <form>
+                <label for="instrument">Instrument:</label>
+                <select id="instrument" name="instrument" required>
+                    <option value=""> wybierz instrument </option>
+                    <option value="fortepian">Fortepian</option>
+                    <option value="skrzypce">Skrzypce</option>
+                    <option value="gitara">Gitara</option>
+                    <option value="perkusja">Perkusja</option>
+                    <option value="saksofon">Saksofon</option>
+                </select>
+                <br><br>
+                <label for="termin">Termin zajęć:</label>
+                <input type="datetime-local" id="termin" name="termin" required>
+                <br><br>
+                <button type="submit">Zapisz się</button>
+            </form>
+        </section>
+        <section id="kadra">
+            <h2>Kadra nauczycielska</h2>
+            <img src="user.webp" alt="nauczyciel1">
+            <p>Jan Kowalski - nauczyciel fortepianu</p>
+            <img src="user.webp" alt="nauczyciel2">
+            <p>Anna Nowak - nauczyciel skrzypiec</p>
+            <img src="user.webp" alt="nauczyciel3">
+            <p>Piotr Wiśniewski - nauczyciel gitary</p>
+            <img src="user.webp" alt="nauczyciel4">
+            <p>Maria Zielińska - nauczyciel perkusji</p>
+            <img src="user.webp" alt="nauczyciel5">
+            <p>Paweł Lewandowski - nauczyciel saksofonu</p>
+        </section>
     </main>
     <footer>
-        <p>&copy; 2023 Szkoła muzyczna. Wszelkie prawa zastrzeżone.</p>
+        <p>&copy; 2027 Szkoła muzyczna. Wszelkie prawa zastrzeżone.</p>
     </footer>
 </body>
 </html>
