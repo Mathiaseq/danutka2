@@ -19,4 +19,8 @@ function wycena(){
         }
     document.getElementById("koszt").innerHTML = "Koszt przesyłki: " +cena+ " zł"; 
 }
-
+function wyswietl(){
+    let imie = document.getElementById("imie").value;
+    let wynik = document.getElementById("wynik");
+    wynik.innerHTML = "Witaj, " + imie + "!";
+}
