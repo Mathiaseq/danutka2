@@ -50,33 +50,55 @@
         <section id="galeria">
             <h2>Galeria</h2>
             <div class="gallery">
-                <img src="images/instrument1.jpg" alt="Instrument 1">
-                <img src="images/instrument2.jpg" alt="Instrument 2">
-                <img src="images/instrument3.jpg" alt="Instrument 3">
+                <img src="images/fortepian.jpg" alt="Fortepian">
+                <img src="images/skrzypce.jpg" alt="Skrzypce">
+                <img src="images/gitara.jpg" alt="Gitara">
+                <img src="images/perkusja.jpg" alt="Perkusja">
+                <img src="images/saksofon.jpg" alt="Saksofon">
             </div>
         </section>
         <section id="cennik">
             <h2>Cennik</h2>
-            <table border="1">
-                <tr><th>Usługa</th><th>Czas trwania</th><th>Cena</th></tr>
-                <tr><td>Lekcje gry na instrumentach</td><td>45 minut</td><td>50 zł</td></tr>
+            <table>
+                <tr><th>Zajęcia</th><th>Czas trwania</th><th>Cena</th></tr>
+                <tr><td>Fortepian</td><td>45 minut</td><td>70 zł</td></tr>
+                <tr><td>Skrzypce</td><td>45 minut</td><td>75 zł</td></tr>
+                <tr><td>Gitara</td><td>45 minut</td><td>60 zł</td></tr>
+                <tr><td>Perkusja</td><td>45 minut</td><td>65 zł</td></tr>
+                <tr><td>Saksofon</td><td>45 minut</td><td>70 zł</td></tr>
                 <tr><td>Zajęcia wokalne</td><td>45 minut</td><td>50 zł</td></tr>
                 <tr><td>Teoria muzyki</td><td>45 minut</td><td>50 zł</td></tr>
-                <tr><td>Warsztaty muzyczne</td><td>90 minut</td><td>100 zł</td></tr>
             </table>
         </section>
         <section id="terminarz">
-            <h2>Wybór instrumentu i terminu</h2>
-            <form>
+            <h2>Zapisy na zajęcia</h2>
+            <form id="formularz">
+                <label for="imie">Imię i nazwisko:</label>
+                <input type="text" id="imie" name="imie" required>
+                <br><br>
+                <label for="email">Adres e-mail:</label>
+                <input type="email" id="email" name="email" required>
+                <br><br>
                 <label for="instrument">Instrument:</label>
                 <select id="instrument" name="instrument" required>
-                    <option value=""> wybierz instrument </option>
+                    <option value="">wybierz instrument</option>
                     <option value="fortepian">Fortepian</option>
                     <option value="skrzypce">Skrzypce</option>
                     <option value="gitara">Gitara</option>
                     <option value="perkusja">Perkusja</option>
                     <option value="saksofon">Saksofon</option>
                 </select>
+                <br><br>
+                <label for="poziom">Poziom:</label>
+                <select id="poziom" name="poziom" required>
+                    <option value="">wybierz poziom</option>
+                    <option value="poczatkujacy">Początkujący</option>
+                    <option value="sredni">Średniozaawansowany</option>
+                    <option value="zaawansowany">Zaawansowany</option>
+                </select>
+                <br><br>
+                <label for="liczba">Lekcje w tygodniu:</label>
+                <input type="number" id="liczba" name="liczba" min="1" max="5" value="1" required>
                 <br><br>
                 <label for="termin">Termin zajęć:</label>
                 <input type="datetime-local" id="termin" name="termin" required>
